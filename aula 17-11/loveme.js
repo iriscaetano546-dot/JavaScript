@@ -1,0 +1,1 @@
+console.log("É sempre bom amar")
